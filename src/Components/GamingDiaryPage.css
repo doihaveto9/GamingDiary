@@ -1,0 +1,32 @@
+.background {
+        min-height: 100vh;
+        background: linear-gradient(135deg, #2fa4f2 0%, #bebebe 100%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        animation: gradientBG 30s ease-in-out infinite;
+        background-size: 400% 400%;
+}
+
+.content {
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 24px;
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        padding: 2rem;
+        min-width: 320px;
+        min-height: 400px;
+        max-width: 90vw;
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}

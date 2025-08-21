@@ -1,0 +1,25 @@
+@font-face {
+  font-family: 'Oswald';
+  src: url('../../assets/fonts/Oswald/static/Oswald-Regular.ttf').format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Russo_One';
+  src: url('../../assets/fonts/Russo_One/RussoOne-Regular.ttf').format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.oswald-font {
+  font-family: 'Oswald', sans-serif;
+}
+
+.russo-font {
+  font-family: 'RussoOne', sans-serif;
+}
+
+.translucent {
+  background: rgba(0, 0, 0, 0.5); /* white, 50% opacity */
+}
