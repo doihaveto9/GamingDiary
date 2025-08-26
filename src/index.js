@@ -6,24 +6,12 @@ import './index.css';
 import reportWebVitals from './reportWebVitals';
 import "bootstrap/dist/css/bootstrap.min.css";
 
-// Imported Components
-import GamingDiaryPage from './Components/GamingDiaryPage'; // Import the GamingDiaryPage component
-//import App from './App';
-import NavBar from './Components/NavBar/NavBar';
-import HomePage from './Components/HomePage/HomePage';
+import App from './App';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <NavBar />
-    <div className='background'>
-      <BrowserRouter>
-        <Routes>
-          <Route path='/' element={<GamingDiaryPage />}/>
-          <Route path='/home' element={<HomePage />}/>
-        </Routes>
-      </BrowserRouter>
-    </div>
+    <App />
   </React.StrictMode>
 );
 

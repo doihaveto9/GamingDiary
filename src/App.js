@@ -1,24 +1,27 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import NavBar from './Components/NavBar/NavBar';
+import HomePage from './Components/HomePage/HomePage';
+import LogIn from './Components/UserComponent/LogIn/LogIn';
+import GamingDiaryPage from './Components/GamingDiaryPage';
 
 function App() {
+  const [loggedIn, setLoggedIn] = useState(false);
+  const [username, setUser] = useState("");
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <NavBar loggedIn={loggedIn} setLoggedIn={setLoggedIn} userName={username} />
+      <div className='background'>
+        <BrowserRouter>
+          <Routes>
+            <Route path='/' element={<GamingDiaryPage />} />
+            <Route path='/home' element={<HomePage />} />
+            <Route path='/login' element={<LogIn setLoggedIn={setLoggedIn} setUser={setUser} />} />
+          </Routes>
+        </BrowserRouter>
+      </div>
+    </>
   );
 }
 
